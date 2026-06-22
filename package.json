@@ -1,0 +1,21 @@
+{
+  "name": "ansh-playground",
+  "version": "1.0.0",
+  "description": "A smooth browser platform game built with HTML, CSS, and JavaScript.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "preview": "npx serve ."
+  },
+  "keywords": [
+    "game",
+    "canvas",
+    "platformer",
+    "javascript"
+  ],
+  "author": "Ansh",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}

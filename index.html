@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ansh playground</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar" aria-label="Game controls and score">
+        <div>
+          <h1>Ansh playground</h1>
+          <p>Run, jump, collect coins, and accept Ansh's challenge.</p>
+        </div>
+        <div class="hud">
+          <span>Coins <strong id="coins">0</strong></span>
+          <span>Lives <strong id="lives">3</strong></span>
+          <span>Mode <strong id="mode">Normal</strong></span>
+        </div>
+      </section>
+
+      <section class="game-wrap">
+        <canvas id="game" width="960" height="540" aria-label="Ansh playground game"></canvas>
+
+        <aside class="panel">
+          <button id="startBtn">Start</button>
+          <button id="resetBtn">Reset</button>
+
+          <label>
+            Animation
+            <select id="animationMode">
+              <option value="smooth">Smooth</option>
+              <option value="snappy">Snappy</option>
+              <option value="floaty">Floaty</option>
+            </select>
+          </label>
+
+          <label class="toggle">
+            <input type="checkbox" id="assistMode" />
+            Assist mode
+          </label>
+
+          <div class="controls">
+            <h2>Controls</h2>
+            <p><kbd>A</kbd>/<kbd>D</kbd> or <kbd>&larr;</kbd>/<kbd>&rarr;</kbd> move</p>
+            <p><kbd>W</kbd>/<kbd>Space</kbd>/<kbd>&uarr;</kbd> jump</p>
+            <p><kbd>Shift</kbd> dash</p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
